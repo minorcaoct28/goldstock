@@ -1,0 +1,61 @@
+{
+  "models": {
+    "Panel pretrained + target finetuned": {
+      "config": {
+        "network": {
+          "d_model": 32,
+          "cnn_channels": 4,
+          "heads": 4,
+          "layers": 2,
+          "ff": 64,
+          "dropout": 0.1,
+          "learning_rate": 0.0001,
+          "weight_decay": 0.0001,
+          "batch": 64,
+          "kernel": 5,
+          "loss": "bce"
+        },
+        "pretrain_epochs": 10,
+        "finetune_lr_ratio": 1.0,
+        "positive_weight": 1.0
+      },
+      "epochs": 14,
+      "selected_threshold": 0.07660899808009465,
+      "pooled_validation_brier": 0.012875027849626816
+    },
+    "Target-only CNN-iTransformer": {
+      "config": {
+        "network": {
+          "d_model": 64,
+          "cnn_channels": 8,
+          "heads": 4,
+          "layers": 2,
+          "ff": 128,
+          "dropout": 0.2,
+          "learning_rate": 5.9999999999999995e-05,
+          "weight_decay": 2e-05,
+          "batch": 64,
+          "kernel": 1,
+          "loss": "bce"
+        },
+        "pretrain_epochs": 0,
+        "finetune_lr_ratio": 1.0,
+        "positive_weight": 1.0
+      },
+      "epochs": 16,
+      "selected_threshold": 0.07287472082922856,
+      "pooled_validation_brier": 0.013114716271619207
+    }
+  },
+  "source_feature_count": 15,
+  "rerun_feature_count": 14,
+  "logistic": {
+    "config": {
+      "C": 0.001,
+      "penalty": "l2",
+      "class_weight": null
+    },
+    "selected_threshold": 0.03176112915182094,
+    "pooled_validation_brier": 0.01322019230587687
+  }
+}

@@ -1,0 +1,14 @@
+# Verified with Python 3.12 on macOS arm64.
+numpy==2.3.5
+pandas==2.2.3
+openpyxl==3.1.5
+torch==2.14.1
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+akshare==1.19.1
+requests==2.34.2
+curl_cffi==0.16.3
+joblib==1.6.0
+exchange-calendars==4.13.2

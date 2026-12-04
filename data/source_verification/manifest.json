@@ -1,0 +1,87 @@
+{
+  "downloaded_at_utc": "2026-10-10T09:06:49.574511+00:00",
+  "akshare_version": "1.19.1",
+  "series": {
+    "600547.SS": {
+      "status": "downloaded",
+      "function": "stock_zh_a_daily",
+      "parameters": {
+        "symbol": "sh600547",
+        "start_date": "20160601",
+        "end_date": "20260703",
+        "adjust": ""
+      },
+      "file": "600547.SS.csv",
+      "sha256": "d94cfa460a5c7244607f126b160f795d1971ed6c0ddfd9c472b7ced40b7492f3",
+      "rows": 2419,
+      "start": "2016-06-01",
+      "end": "2026-07-03",
+      "workbook_common_rows": 2398,
+      "matching_close_rows": 2398,
+      "different_close_rows": 0,
+      "missing_workbook_quotes_available": [],
+      "prior_attempt_errors": []
+    },
+    "601899.SS": {
+      "status": "downloaded",
+      "function": "stock_zh_a_daily",
+      "parameters": {
+        "symbol": "sh601899",
+        "start_date": "20160601",
+        "end_date": "20260703",
+        "adjust": ""
+      },
+      "file": "601899.SS.csv",
+      "sha256": "51a71ea6ff34d5eb5fef67917038b5d2b0309b81962a6c5ca37924152c8af7f6",
+      "rows": 2443,
+      "start": "2016-06-01",
+      "end": "2026-07-03",
+      "workbook_common_rows": 2422,
+      "matching_close_rows": 2421,
+      "different_close_rows": 1,
+      "missing_workbook_quotes_available": [],
+      "prior_attempt_errors": []
+    },
+    "600489.SS": {
+      "status": "downloaded",
+      "function": "stock_zh_a_daily",
+      "parameters": {
+        "symbol": "sh600489",
+        "start_date": "20160601",
+        "end_date": "20260703",
+        "adjust": ""
+      },
+      "file": "600489.SS.csv",
+      "sha256": "00c7f8248991da2c8721cb90db601422711d2cc280dd19b880bd3dc9696443b5",
+      "rows": 2438,
+      "start": "2016-06-01",
+      "end": "2026-07-03",
+      "workbook_common_rows": 2417,
+      "matching_close_rows": 2414,
+      "different_close_rows": 3,
+      "missing_workbook_quotes_available": [],
+      "prior_attempt_errors": []
+    },
+    "600988.SS": {
+      "status": "downloaded",
+      "function": "stock_zh_a_daily",
+      "parameters": {
+        "symbol": "sh600988",
+        "start_date": "20160601",
+        "end_date": "20260703",
+        "adjust": ""
+      },
+      "file": "600988.SS.csv",
+      "sha256": "9df0b8cc89745b1341fc3bbb421b40acb0bcc044427f2234d4eb5d68ed4b8def",
+      "rows": 2439,
+      "start": "2016-06-01",
+      "end": "2026-07-03",
+      "workbook_common_rows": 2418,
+      "matching_close_rows": 2418,
+      "different_close_rows": 0,
+      "missing_workbook_quotes_available": [],
+      "prior_attempt_errors": []
+    }
+  },
+  "workbook_sha256": "8796bbbbdaaac03e4d9656a506043b8ef34ab99715028e5e1f97b3487fdeef8d"
+}

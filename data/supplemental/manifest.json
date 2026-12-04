@@ -1,0 +1,61 @@
+{
+  "downloaded_at_utc": "2026-10-10T07:42:25.303452+00:00",
+  "requested_start": "2016-06-01",
+  "requested_end": "2026-06-17",
+  "series": {
+    "XAUUSD": {
+      "name": "XAUUSD",
+      "source": "AKShare / Sina",
+      "series_id": "hf_XAU (London spot gold, not GC futures)",
+      "url": "https://finance.sina.com.cn/futures/quotes/XAU.shtml",
+      "timezone": "UTC",
+      "close_time": "00:00",
+      "next_day": true,
+      "unit": "USD/troy ounce",
+      "price_type": "daily close/last quote",
+      "availability_rule": "date-only daily bar; conservative availability at following UTC midnight; actual bar cutoff unverified",
+      "rows": 2603,
+      "start": "2016-06-01",
+      "end": "2026-06-17",
+      "status": "downloaded",
+      "file": "XAUUSD.csv",
+      "sha256": "a3ba2adaf908bc7f2eae129430f945cc1828299a48472eba1ff1cd863a31c4b1"
+    },
+    "DXY": {
+      "name": "DXY",
+      "source": "Yahoo Finance",
+      "series_id": "DX-Y.NYB (US Dollar Index)",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
+      "timezone": "UTC",
+      "close_time": "00:00",
+      "next_day": true,
+      "unit": "index points",
+      "price_type": "daily close/last quote",
+      "availability_rule": "date-only global daily bar; conservative availability at following UTC midnight; actual bar cutoff unverified",
+      "rows": 2526,
+      "start": "2016-06-01",
+      "end": "2026-06-17",
+      "status": "downloaded",
+      "file": "DXY.csv",
+      "sha256": "c2707a96186270dd2c6505cd1db1b9427c6770065653b7a4804c0da393420fee"
+    },
+    "USDCNY": {
+      "name": "USDCNY",
+      "source": "Yahoo Finance",
+      "series_id": "CNY=X (USD/CNY quote)",
+      "url": "https://finance.yahoo.com/quote/CNY=X/history/",
+      "timezone": "UTC",
+      "close_time": "00:00",
+      "next_day": true,
+      "unit": "CNY per USD",
+      "price_type": "daily close/last quote",
+      "availability_rule": "date-only daily quote; conservative availability at following UTC midnight; actual bar cutoff unverified",
+      "rows": 2612,
+      "start": "2016-06-01",
+      "end": "2026-06-17",
+      "status": "downloaded",
+      "file": "USDCNY.csv",
+      "sha256": "f40ce8a248a3efe6254f998ccd9dbd2ea6460b0e4f4f1a7d81893059abb4be1a"
+    }
+  }
+}

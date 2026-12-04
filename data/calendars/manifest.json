@@ -1,0 +1,77 @@
+{
+  "created_at_utc": "2026-10-10T09:29:49.705166+00:00",
+  "package": "exchange_calendars",
+  "version": "4.13.2",
+  "start": "2016-06-01",
+  "end": "2026-07-10",
+  "schedules": {
+    "XSHG": {
+      "file": "XSHG.csv",
+      "sha256": "3e75a5fb2069e924843999b7f0c4191be75c846f8ffc3ae647aafa85c0a80a4b",
+      "rows": 2454,
+      "early_close_count": 0
+    },
+    "XHKG": {
+      "file": "XHKG.csv",
+      "sha256": "56f122a53ca62d336750ad5b8e4edfb2146aa5d1b9a1951220691d39a7cc3608",
+      "rows": 2485,
+      "early_close_count": 23
+    },
+    "XNYS": {
+      "file": "XNYS.csv",
+      "sha256": "8ce7603bbb2044ee1cc7d0e5e7d4861be99631a2021de018e11591063cb31a21",
+      "rows": 2541,
+      "early_close_count": 21
+    }
+  },
+  "sources": [
+    "https://github.com/gerrymanoim/exchange_calendars",
+    "https://www.hkex.com.hk/News/Market-Communications/2020/2010132news?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2023/2307172news?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2016/160725news?sc_lang=en",
+    "https://www.hkex.com.hk/Global/Exchange/FAQ/Securities-Market/Trading/CAS?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2019/190731news?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2022/221102news?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2023/2309012news?sc_lang=en",
+    "https://www.hkex.com.hk/News/Market-Communications/2023/2309083news?sc_lang=en"
+  ],
+  "limitations": [
+    "Rule-based exchange schedules are not security-specific suspension records.",
+    "HK 10-minute conservative auction buffer from 2016-07-25; HSI uses same upper bound.",
+    "Daily source vendor publication timestamps/revision vintages are unavailable; closing or next-UTC-midnight availability is an operational assumption."
+  ],
+  "weather_overrides": {
+    "file": "hk_weather_overrides.csv",
+    "sha256": "8b41287fee54d19df0dab7d67b2a146cd52c2d189c83cbfe084082a1f77da105",
+    "records": [
+      {
+        "date": "2019-07-31",
+        "action": "early_close",
+        "close_local": "13:55",
+        "reason": "Typhoon Wipha trading terminated",
+        "source_url": "https://www.hkex.com.hk/News/Market-Communications/2019/190731news?sc_lang=en"
+      },
+      {
+        "date": "2022-11-02",
+        "action": "early_close",
+        "close_local": "13:55",
+        "reason": "Typhoon Nalgae trading suspended",
+        "source_url": "https://www.hkex.com.hk/News/Market-Communications/2022/221102news?sc_lang=en"
+      },
+      {
+        "date": "2023-09-01",
+        "action": "closed",
+        "close_local": "",
+        "reason": "Typhoon Saola all trading sessions cancelled",
+        "source_url": "https://www.hkex.com.hk/News/Market-Communications/2023/2309012news?sc_lang=en"
+      },
+      {
+        "date": "2023-09-08",
+        "action": "closed",
+        "close_local": "",
+        "reason": "Black rainstorm and extreme conditions all sessions cancelled",
+        "source_url": "https://www.hkex.com.hk/News/Market-Communications/2023/2309083news?sc_lang=en"
+      }
+    ]
+  }
+}
